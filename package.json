@@ -1,0 +1,15 @@
+{
+  "name": "niigemlab-secure-demo",
+  "version": "1.23.0",
+  "private": true,
+  "description": "НийгэмLab v23 — Блюпринт ба Word экспорт",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "load-test": "node scripts/load-test.mjs",
+    "monitor": "node scripts/monitor-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

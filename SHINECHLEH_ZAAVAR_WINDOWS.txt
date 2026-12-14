@@ -1,0 +1,11 @@
+НИЙГЭМLAB v8 — Windows/Railway шинэчлэх
+
+Эхлээд Railway -> Backups -> Volume-ээ нөөцөл.
+ZIP -> Extract All -> NiigemLab хавтсанд CMD нээ.
+
+railway link --project adorable-happiness --environment production --service sincere-forgiveness
+railway up
+
+Deployments -> Active -> сайтаа Ctrl+F5.
+PDF импорт Railway-д poppler-utils шаарддаг; railpack.json үүнийг суулгана.
+Дэлгэрэнгүй заавар: PDF_WORD_IMPORT_ZAAVAR.txt

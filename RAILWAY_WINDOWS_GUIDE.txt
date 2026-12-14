@@ -1,0 +1,24 @@
+НИЙГЭМLAB v5 — RAILWAY ДЭЭР КОД ШИНЭЧЛЭХ
+=====================================
+
+Танд Railway дээр сайт аль хэдийн ажиллаж байгаа тул шинэ төсөл,
+шинэ Service, шинэ Volume, шинэ домэйн үүсгэх хэрэггүй.
+
+Хэрэгжүүлэх зөв заавар: SHINECHLEH_ZAAVAR_WINDOWS.txt
+
+Project: adorable-happiness
+Service: sincere-forgiveness
+Environment: production
+Data Volume: /data
+
+1. Railway Backups дээр Volume-ийн нөөц хуулбар авч шалга.
+2. ZIP-ийг задлаад NiigemLab хавтасны дотор cmd нээ.
+3. railway login
+4. railway link --project adorable-happiness --environment production --service sincere-forgiveness
+5. railway status
+6. railway up
+7. Railway Deployments дээр Active эсэхийг шалга.
+8. https://niigem-sudlal-soril-medlegiinsan.up.railway.app/ дээр Ctrl+F5.
+
+Хуучин өгөгдлийг хадгалах бол /data Volume-ийг салгах, устгахгүй.
+Сайтын нууц үгийг ZIP код дотор хадгалаагүй.

@@ -1,0 +1,3 @@
+НИЙГЭМLAB v8: PDF, Word, Excel импорт
+
+Дэлгэрэнгүй: PDF_WORD_IMPORT_ZAAVAR.txt
